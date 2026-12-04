@@ -1,0 +1,14 @@
+/* Layer 1: Hide unescaped custom reasoning tags inside rendered chat messages */
+body.lts-enabled #chat .mes_text thinking,
+body.lts-enabled #chat .mes_text thought,
+body.lts-enabled #chat .mes_text antthinking,
+body.lts-enabled #chat .mes_text reasoning,
+body.lts-enabled #chat .mes_text scratchpad,
+body.lts-enabled #chat .mes_text internal,
+body.lts-enabled #chat .mes_text internal_thought,
+body.lts-enabled #chat .mes_text reflection,
+body.lts-enabled #chat .mes_text cot,
+body.lts-enabled #chat .mes_text monologue,
+body.lts-enabled #chat .mes_text .lts-hidden-block {
+  display: none !important;
+}
